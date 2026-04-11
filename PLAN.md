@@ -1,8 +1,8 @@
-# Planejamento do Site — Minha Jornada em TI
+# Planejamento do Site — Sushi House
 
 ## Visão Geral
 
-Este projeto tem como objetivo desenvolver um site simples com três páginas interligadas, apresentando a jornada do autor na área de Tecnologia da Informação, seus objetivos e formas de contato.
+Este projeto tem como objetivo desenvolver um site simples com três páginas interligadas, apresentando um restaurante de sushi, seu cardápio e formas de contato.
 
 ---
 
@@ -10,19 +10,15 @@ Este projeto tem como objetivo desenvolver um site simples com três páginas in
 
 Finalidade:  
 
-Apresentar o site e dar uma visão geral sobre a jornada na área de TI.
+Apresentar o restaurante e dar uma visão geral sobre o site.
 
 Conteúdo principal:
 
-- Título: "Minha Jornada em TI"
-
+- Título: "Sushi House"
 - Texto de boas-vindas
-
-- Breve descrição sobre o curso de Análise e Desenvolvimento de Sistemas
-
-- Explicação do interesse pela área de tecnologia
-
-- Links para as páginas "Sobre" e "Contato"
+- Pequena descrição do restaurante
+- Destaque para a qualidade e tradição da comida japonesa
+- Links para as páginas "Sobre" e "Cardápio"
 
 ---
 
@@ -30,65 +26,45 @@ Conteúdo principal:
 
 Finalidade:  
 
-Apresentar informações sobre o autor e seus objetivos profissionais.
+Apresentar informações sobre o restaurante.
 
 Conteúdo principal:
 
-- Nome do autor (Danilo Hioshi)
-
-- Curso: Análise e Desenvolvimento de Sistemas
-
-- Área de interesse (programação, tecnologia, desenvolvimento)
-
-- Objetivos profissionais (crescer na área de TI, trabalhar com desenvolvimento)
-
-- Motivação para entrar na área
+- História do restaurante
+- Missão (oferecer sushi de qualidade)
+- Valores (qualidade, tradição, bom atendimento)
+- Breve descrição da culinária japonesa
 
 ---
 
-## Página 3 — Contato
+## Página 3 — Cardápio
 
 Finalidade:  
 
-Permitir que visitantes entrem em contato.
+Apresentar os pratos disponíveis.
 
 Conteúdo principal:
 
-- Email fictício (ex: danilotakakua@icloud.com)
-
-- Telefone fictício (ex: (11) 91644-5025)
-
-- Formulário simples contendo:
-
-  - Nome
-
-  - Email
-
-  - Mensagem
-
-- Mensagem de agradecimento
+- Lista de produtos (sushi, temaki, combos)
+- Nome dos pratos
+- Preços
+- Imagens ilustrativas dos alimentos
 
 ---
 
 ## Estrutura de Navegação
 
 - Home → Sobre
-
-- Home → Contato
-
+- Home → Cardápio
 - Sobre → Home
-
-- Sobre → Contato
-
-- Contato → Home
-
-- Contato → Sobre
+- Sobre → Cardápio
+- Cardápio → Home
+- Cardápio → Sobre
 
 ---
 
 ## Considerações Finais
 
-O site será desenvolvido com HTML puro, sem utilização de CSS nesta etapa, seguindo as orientações do projeto.  
+O site será desenvolvido com HTML e CSS, seguindo as orientações do projeto.
 
 O foco será na organização do conteúdo, uso correto das tags semânticas e navegação entre páginas.
- 

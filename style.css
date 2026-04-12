@@ -1,0 +1,190 @@
+
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background-color: #f4f4f4;
+}
+
+
+header {
+    background-color: #111;
+    color: white;
+    padding: 15px;
+
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+
+nav {
+    display: flex;
+    gap: 15px;
+    align-items: center;
+    margin-top: 10px;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+nav a:hover {
+    color: #ff4d4d;
+}
+
+
+main {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    padding: 20px;
+}
+
+
+.banner {
+    width: 90%;
+    max-width: 1000px;
+    height: 250px;
+    margin-bottom: 20px;
+    border-radius: 10px;
+
+    background-image: url("https://images.unsplash.com/photo-1553621042-f6e147245754");
+    background-size: cover;
+    background-position: center;
+}
+
+
+.container {
+    width: 90%;
+    max-width: 1200px;
+    background-color: white;
+    padding: 30px;
+    border-radius: 12px;
+}
+
+
+.titulo {
+    text-align: center;
+    margin-bottom: 30px;
+    font-size: 28px;
+}
+
+
+.cards {
+    display: flex;
+    justify-content: center;
+    gap: 25px;
+    flex-wrap: wrap;
+}
+
+
+.card {
+    background: #fff;
+    border-radius: 15px;
+    width: 260px;
+    overflow: hidden;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.2);
+    transition: 0.3s;
+}
+
+
+.card:hover {
+    transform: scale(1.05);
+}
+
+
+.card img {
+    width: 100%;
+    height: 160px;
+    object-fit: cover;
+}
+
+
+.card-info {
+    padding: 15px;
+    text-align: center;
+}
+
+.card-info h3 {
+    margin-bottom: 10px;
+}
+
+
+.preco {
+    color: #ff4d4d;
+    font-weight: bold;
+    font-size: 18px;
+}
+
+
+footer {
+    background-color: #111;
+    color: white;
+    text-align: center;
+    padding: 10px;
+    margin-top: 20px;
+}
+/* HERO (parte de cima 🔥) */
+.hero {
+    width: 100%;
+    height: 80vh;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+
+    background-image: url("https://images.unsplash.com/photo-1579871494447-9811cf80d66c");
+    background-size: cover;
+    background-position: center;
+    color: white;
+}
+
+/* overlay escuro */
+.hero::after {
+    content: "";
+    position: absolute;
+    width: 100%;
+    height: 80vh;
+    background: rgba(0,0,0,0.5);
+}
+
+/* texto por cima */
+.hero-text {
+    position: relative;
+    z-index: 1;
+    max-width: 600px;
+}
+
+.hero-text h2 {
+    font-size: 40px;
+    margin-bottom: 15px;
+}
+
+.hero-text p {
+    font-size: 18px;
+    margin-bottom: 20px;
+}
+
+/* botão */
+.btn {
+    background: #ff4d4d;
+    color: white;
+    padding: 12px 25px;
+    text-decoration: none;
+    border-radius: 8px;
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+.btn:hover {
+    background: #e63946;
+}
+
+/* seção de destaque */
+.destaque {
+    margin-top: 30px;
+    text-align: center;
+}
